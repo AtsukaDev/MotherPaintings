@@ -1,0 +1,10 @@
+<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="canvas-texture" x="0" y="0" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#fafaf8"/>
+      <path d="M0,0 L4,4 M4,0 L0,4" stroke="#f0f0ed" stroke-width="0.5" opacity="0.3"/>
+      <circle cx="2" cy="2" r="0.3" fill="#e8e8e5" opacity="0.2"/>
+    </pattern>
+  </defs>
+  <rect width="200" height="200" fill="url(#canvas-texture)"/>
+</svg>

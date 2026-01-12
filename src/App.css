@@ -1,17 +1,75 @@
-@import url('https://fonts.googleapis.com/css2?family=Anton&family=Dancing+Script:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Dancing+Script:wght@400..700&display=swap');
 
 @import "tailwindcss";
 
-.anton-regular {
-    font-family: "Anton", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-  }
-
+body {
+  background-color: #fafaf8;
+  background-image: 
+    repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0,0,0,.03) 2px, rgba(0,0,0,.03) 4px),
+    repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(0,0,0,.03) 2px, rgba(0,0,0,.03) 4px);
+  font-family: 'Roboto', sans-serif;
+}
 
 .dancing-script {
     font-family: "Dancing Script", cursive;
     font-optical-sizing: auto;
     font-weight: 500;
     font-style: normal;
+}
+
+/* Couleur orange signature */
+.accent-orange {
+  color: #ff8c42;
+}
+
+.bg-accent-orange {
+  background-color: #ff8c42;
+}
+
+.hover-accent-orange:hover {
+  color: #ff8c42;
+  transition: color 0.3s ease;
+}
+
+.btn-artist {
+  position: relative;
+  padding: 12px 32px;
+  background: linear-gradient(135deg, #ff8c42 0%, #ff9d5c 100%);
+  color: white;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.btn-artist::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.btn-artist:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.btn-artist:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(255, 140, 66, 0.4);
+}
+
+.canvas-section {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
 }
